@@ -2,7 +2,7 @@
   "id": "runyth-order-class-assassin-1424",
   "title": "Runyth Order: Class Assassin 1424",
   "description": "A D&D 5e complementary provider implementing the Assassin 1424 Rogue subclass and its supported automation.",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "authors": [
     {
       "name": "Runyth",
@@ -11,7 +11,7 @@
   ],
   "url": "https://github.com/Runyth/foundry-runyth-order-class-assassin-1424",
   "manifest": "https://github.com/Runyth/foundry-runyth-order-class-assassin-1424/releases/latest/download/module.json",
-  "download": "https://github.com/Runyth/foundry-runyth-order-class-assassin-1424/releases/download/v1.0.8/runyth-order-class-assassin-1424-v1.0.8-mod.zip",
+  "download": "https://github.com/Runyth/foundry-runyth-order-class-assassin-1424/releases/download/v1.0.9/runyth-order-class-assassin-1424-v1.0.9-mod.zip",
   "license": "LICENSE",
   "readme": "README.md",
   "changelog": "CHANGELOG.md",
@@ -41,7 +41,7 @@
   "packs": [
     {
       "name": "character-options",
-      "label": "Runyth Order: Class Assassin 1424 \u2014 Character Options",
+      "label": "Runyth Order: Class Assassin 1424 — Character Options",
       "path": "packs/character-options-v2.db",
       "type": "Item",
       "system": "dnd5e",
@@ -59,7 +59,7 @@
     },
     {
       "name": "features",
-      "label": "Runyth Order: Class Assassin 1424 \u2014 Features",
+      "label": "Runyth Order: Class Assassin 1424 — Features",
       "path": "packs/features-v2.db",
       "type": "Item",
       "system": "dnd5e",
@@ -70,7 +70,7 @@
     },
     {
       "name": "equipment",
-      "label": "Runyth Order: Class Assassin 1424 \u2014 Equipment",
+      "label": "Runyth Order: Class Assassin 1424 — Equipment",
       "path": "packs/equipment-v2.db",
       "type": "Item",
       "system": "dnd5e",

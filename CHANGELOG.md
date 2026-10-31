@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.9 — 2026-11-01
+
+- Licensed the compendium content records as `CC BY-SA 4.0` in the junction source data and stated the content licence in the README.
+- Preserved canonical content version `1.0.5`. This patch changes licence metadata only and requires no content migration.
+
 ## 1.0.8 — 2026-10-31
 
 - Renamed the release archives to `runyth-order-class-assassin-1424-v1.0.8-mod.zip`, `-src.zip`, and `-doc.zip`.
