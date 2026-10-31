@@ -20,7 +20,7 @@
         "assassinStrike": "native-critical-damage-dialog"
       },
       "provenance": "Runyth",
-      "contentHash": "111557d81238488d95731c9465a157f7d57153ae6fc132cb82b6e7bb31784340"
+      "contentHash": "9cda79b782c0e147894d68542818ce4af1217310c673ee89835bc56233dadec6"
     },
     "runyth-order": {
       "source": {
@@ -30,7 +30,7 @@
         "entryId": "assassinate",
         "sourceUuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a551000000000003",
         "contentVersion": "1.0.5",
-        "checksum": "111557d81238488d95731c9465a157f7d57153ae6fc132cb82b6e7bb31784340",
+        "checksum": "9cda79b782c0e147894d68542818ce4af1217310c673ee89835bc56233dadec6",
         "importedAt": "2026-07-27T00:00:00.000Z"
       }
     }
@@ -91,7 +91,7 @@
       "custom": "Runyth",
       "book": "Runyth Order",
       "page": "",
-      "license": "AGPL-3.0-or-later",
+      "license": "CC BY-SA 4.0",
       "rules": "2024"
     },
     "identifier": "assassinate",

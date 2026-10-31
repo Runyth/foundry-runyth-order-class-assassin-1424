@@ -115,6 +115,10 @@ When the release is published, paste this manifest URL into Foundry's **Add-on M
 https://github.com/Runyth/foundry-runyth-order-class-assassin-1424/releases/latest/download/module.json
 ```
 
+## Content licence
+
+Gameplay and homebrew content in the compendium packs, including the Assassin 1424 subclass, features, and equipment entries, is licensed as `CC BY-SA 4.0`. Source code and interface strings are `AGPL-3.0-or-later`. See `## Licence` below for the program licence text.
+
 ## Licence
 Copyright © 2026  [Daniel Braniewski](https://brani.dev/)
 

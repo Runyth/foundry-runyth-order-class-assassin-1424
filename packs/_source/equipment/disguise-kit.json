@@ -20,7 +20,7 @@
         "toolProficiencyKey": "disg"
       },
       "provenance": "Runyth",
-      "contentHash": "b59583765d63c7a818709c4bafbfdd7b2957dd0eb65ec4a87b3e4498eaf9ea91"
+      "contentHash": "bfecbd8a3acd4070d5941dbee45b31f9dd4f1d9c640846179df9c3fe056c0c07"
     },
     "runyth-order": {
       "source": {
@@ -30,7 +30,7 @@
         "entryId": "disguise-kit",
         "sourceUuid": "Compendium.runyth-order-class-assassin-1424.equipment.Item.a557000000000003",
         "contentVersion": "1.0.5",
-        "checksum": "b59583765d63c7a818709c4bafbfdd7b2957dd0eb65ec4a87b3e4498eaf9ea91",
+        "checksum": "bfecbd8a3acd4070d5941dbee45b31f9dd4f1d9c640846179df9c3fe056c0c07",
         "importedAt": "2026-07-27T00:00:00.000Z"
       }
     }
@@ -44,7 +44,7 @@
       "custom": "Runyth",
       "book": "Runyth Order",
       "page": "",
-      "license": "AGPL-3.0-or-later",
+      "license": "CC BY-SA 4.0",
       "rules": "2024"
     },
     "identifier": "disguise-kit",

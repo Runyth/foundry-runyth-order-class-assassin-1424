@@ -20,7 +20,7 @@
         "toolProficiencyKey": "pois"
       },
       "provenance": "Runyth",
-      "contentHash": "1a012e9e81baf6d6541d4915bef9d0201d62ee22ff6134929d6836ff53429a78"
+      "contentHash": "c613233f136f9c32c310b0e0e1d5fd05faee071a842a330fbf11eddae9f81c7c"
     },
     "runyth-order": {
       "source": {
@@ -30,7 +30,7 @@
         "entryId": "poisoners-kit",
         "sourceUuid": "Compendium.runyth-order-class-assassin-1424.equipment.Item.a558000000000003",
         "contentVersion": "1.0.5",
-        "checksum": "1a012e9e81baf6d6541d4915bef9d0201d62ee22ff6134929d6836ff53429a78",
+        "checksum": "c613233f136f9c32c310b0e0e1d5fd05faee071a842a330fbf11eddae9f81c7c",
         "importedAt": "2026-07-27T00:00:00.000Z"
       }
     }
@@ -44,7 +44,7 @@
       "custom": "Runyth",
       "book": "Runyth Order",
       "page": "",
-      "license": "AGPL-3.0-or-later",
+      "license": "CC BY-SA 4.0",
       "rules": "2024"
     },
     "identifier": "poisoners-kit",

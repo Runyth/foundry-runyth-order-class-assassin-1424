@@ -20,7 +20,7 @@
         "advancement": true
       },
       "provenance": "Runyth",
-      "contentHash": "1fcb197953c2cdff568bf09958d82690873fee91b7f963dad4dc0e0d21781cc3"
+      "contentHash": "13d49c5de911d2b7428b3f1d1950254b91d5c743a0cee9548889b25cde51a01f"
     },
     "runyth-order": {
       "source": {
@@ -30,7 +30,7 @@
         "entryId": "assassin-1424",
         "sourceUuid": "Compendium.runyth-order-class-assassin-1424.character-options.Item.a551a551a551a551",
         "contentVersion": "1.0.5",
-        "checksum": "1fcb197953c2cdff568bf09958d82690873fee91b7f963dad4dc0e0d21781cc3",
+        "checksum": "13d49c5de911d2b7428b3f1d1950254b91d5c743a0cee9548889b25cde51a01f",
         "importedAt": "2026-07-27T00:00:00.000Z"
       }
     }
@@ -44,7 +44,7 @@
       "custom": "Runyth",
       "book": "Runyth Order",
       "page": "",
-      "license": "AGPL-3.0-or-later",
+      "license": "CC BY-SA 4.0",
       "rules": "2024"
     },
     "identifier": "runyth-order-class-assassin-1424",

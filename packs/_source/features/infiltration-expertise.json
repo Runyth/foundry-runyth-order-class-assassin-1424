@@ -19,7 +19,7 @@
         "steadyAimIdentifier": "steady-aim"
       },
       "provenance": "Runyth",
-      "contentHash": "8221119678c1a13d2f52be0c8e57cedcce3c4e5dd6d136252b966b85aff33ab5"
+      "contentHash": "9d837196b45f9ed923443df1f61ae4d1287a3d67c7deb483acdbc25dcb7354c2"
     },
     "runyth-order": {
       "source": {
@@ -29,7 +29,7 @@
         "entryId": "infiltration-expertise",
         "sourceUuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a553000000000009",
         "contentVersion": "1.0.5",
-        "checksum": "8221119678c1a13d2f52be0c8e57cedcce3c4e5dd6d136252b966b85aff33ab5",
+        "checksum": "9d837196b45f9ed923443df1f61ae4d1287a3d67c7deb483acdbc25dcb7354c2",
         "importedAt": "2026-07-27T00:00:00.000Z"
       }
     }
@@ -44,7 +44,7 @@
       "custom": "Runyth",
       "book": "Runyth Order",
       "page": "",
-      "license": "AGPL-3.0-or-later",
+      "license": "CC BY-SA 4.0",
       "rules": "2024"
     },
     "identifier": "infiltration-expertise",

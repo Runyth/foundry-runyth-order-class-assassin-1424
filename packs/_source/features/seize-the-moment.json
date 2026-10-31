@@ -23,7 +23,7 @@
         ]
       },
       "provenance": "Runyth",
-      "contentHash": "a4d058775aa9b6f766b0367601d645bc5ea925c8c95d50480ffdd36382b727cd"
+      "contentHash": "c1d645145026279a7cba649e1a4f7c7036f26f30162a643fad2fce13bf7e58b9"
     },
     "runyth-order": {
       "source": {
@@ -33,7 +33,7 @@
         "entryId": "seize-the-moment",
         "sourceUuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a555000000000017",
         "contentVersion": "1.0.5",
-        "checksum": "a4d058775aa9b6f766b0367601d645bc5ea925c8c95d50480ffdd36382b727cd",
+        "checksum": "c1d645145026279a7cba649e1a4f7c7036f26f30162a643fad2fce13bf7e58b9",
         "importedAt": "2026-07-27T00:00:00.000Z"
       }
     }
@@ -48,7 +48,7 @@
       "custom": "Runyth",
       "book": "Runyth Order",
       "page": "",
-      "license": "AGPL-3.0-or-later",
+      "license": "CC BY-SA 4.0",
       "rules": "2024"
     },
     "identifier": "seize-the-moment",

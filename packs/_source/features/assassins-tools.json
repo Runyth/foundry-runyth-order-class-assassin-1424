@@ -17,7 +17,7 @@
       "contentVersion": "1.0.5",
       "automation": {},
       "provenance": "Runyth",
-      "contentHash": "9bf1a61ae47bb6dfefb23999595a570fdee32e1cd456cc18dcade3f87794aad0"
+      "contentHash": "f53c34aad5fccf8fb2ca8e32bab26ab5e85d954e7e27867f3995c6a4e5a8bfb2"
     },
     "runyth-order": {
       "source": {
@@ -27,7 +27,7 @@
         "entryId": "assassins-tools",
         "sourceUuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a552000000000003",
         "contentVersion": "1.0.5",
-        "checksum": "9bf1a61ae47bb6dfefb23999595a570fdee32e1cd456cc18dcade3f87794aad0",
+        "checksum": "f53c34aad5fccf8fb2ca8e32bab26ab5e85d954e7e27867f3995c6a4e5a8bfb2",
         "importedAt": "2026-07-27T00:00:00.000Z"
       }
     }
@@ -42,7 +42,7 @@
       "custom": "Runyth",
       "book": "Runyth Order",
       "page": "",
-      "license": "AGPL-3.0-or-later",
+      "license": "CC BY-SA 4.0",
       "rules": "2024"
     },
     "identifier": "assassins-tools",

@@ -21,7 +21,7 @@
         "damageReaction": "disappearing-act"
       },
       "provenance": "Runyth",
-      "contentHash": "e3c6aaa68d091d1cbe02f02c2272109dff180c129136b0e0f883ab0866be35cf"
+      "contentHash": "fb329e15391cd396d3004ed96518352719addca7f2e5b173fe6b77e469edef46"
     },
     "runyth-order": {
       "source": {
@@ -31,7 +31,7 @@
         "entryId": "shadow-in-the-night",
         "sourceUuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a554000000000013",
         "contentVersion": "1.0.5",
-        "checksum": "e3c6aaa68d091d1cbe02f02c2272109dff180c129136b0e0f883ab0866be35cf",
+        "checksum": "fb329e15391cd396d3004ed96518352719addca7f2e5b173fe6b77e469edef46",
         "importedAt": "2026-07-27T00:00:00.000Z"
       }
     }
@@ -92,7 +92,7 @@
       "custom": "Runyth",
       "book": "Runyth Order",
       "page": "",
-      "license": "AGPL-3.0-or-later",
+      "license": "CC BY-SA 4.0",
       "rules": "2024"
     },
     "identifier": "shadow-in-the-night",
