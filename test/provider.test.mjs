@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (C) 2026 Runyth. See the LICENSE file for rights and obligations.
+// Copyright (C) 2026 Daniel Braniewski. See the LICENSE file for rights and obligations.
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
@@ -13,7 +13,7 @@ test("provider registration identity and compatibility are exact", () => {
   assert.equal(provider.id, "runyth-order-class-assassin-1424");
   assert.equal(provider.moduleId, "runyth-order-class-assassin-1424");
   assert.equal(provider.title, "Runyth Order: Class Assassin 1424");
-  assert.equal(provider.version, "1.0.8");
+  assert.equal(provider.version, "1.0.10");
   assert.equal(provider.metadata.namingSchemeVersion, "1.1");
   assert.equal(provider.metadata.orderName, "Runyth Order");
   assert.equal(provider.metadata.moduleKind, "Class");

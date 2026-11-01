@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.10 - 2026-11-01
+
+### Fixed
+
+- Attributed the source licence headers to the same holder the README Licence chapter names so every module surface carries the same copyright holder.
+
 ## 1.0.9 — 2026-11-01
 
 - Licensed the compendium content records as `CC BY-SA 4.0` in the junction source data and stated the content licence in the README.

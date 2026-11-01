@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (C) 2026 Runyth. See the LICENSE file for rights and obligations.
+// Copyright (C) 2026 Daniel Braniewski. See the LICENSE file for rights and obligations.
 import { CORE_ID, IDENTIFIERS, LEGACY_IDENTIFIERS, LEGACY_IDENTITY, MODULE_ID } from "../constants.mjs";
 import { asArray, getProperty } from "../util/objects.mjs";
 import { providerFlagsOf, sourceBelongsToProvider } from "../core/source.mjs";

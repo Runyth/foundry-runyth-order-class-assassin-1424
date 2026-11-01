@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (C) 2026 Runyth. See the LICENSE file for rights and obligations.
+// Copyright (C) 2026 Daniel Braniewski. See the LICENSE file for rights and obligations.
 import { API_VERSION, CONTENT_VERSION, CORE_API_VERSION, DND5E_VERSION, MODULE_ID, MODULE_TITLE, MODULE_VERSION, PUBLIC_REPOSITORY } from "../constants.mjs";
 import { coreIdentityMigration, legacyIdentityMigration } from "./identity-migration.mjs";
 import { actorValidator } from "./validator.mjs";

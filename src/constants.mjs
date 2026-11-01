@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (C) 2026 Runyth. See the LICENSE file for rights and obligations.
+// Copyright (C) 2026 Daniel Braniewski. See the LICENSE file for rights and obligations.
 export const MODULE_ID = "runyth-order-class-assassin-1424";
 export const PUBLIC_REPOSITORY = "foundry-runyth-order-class-assassin-1424";
 export const MODULE_TITLE = "Runyth Order: Class Assassin 1424";
 export const MODULE_SHORT_TITLE = "Assassin 1424";
-export const MODULE_VERSION = "1.0.8";
+export const MODULE_VERSION = "1.0.10";
 export const CONTENT_VERSION = "1.0.5";
 export const API_VERSION = "1.0.0";
 export const CORE_ID = "runyth-order";

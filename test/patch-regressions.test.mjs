@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Copyright (C) 2026 Runyth. See the LICENSE file for rights and obligations.
+// Copyright (C) 2026 Daniel Braniewski. See the LICENSE file for rights and obligations.
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
@@ -22,7 +22,7 @@ function combat(turn) {
 }
 
 test("patch advances canonical content while retaining the identity migration", async () => {
-  assert.equal(MODULE_VERSION, "1.0.8");
+  assert.equal(MODULE_VERSION, "1.0.10");
   assert.equal(CONTENT_VERSION, "1.0.5");
   const catalog = JSON.parse(await readFile(resolve(root, "packs/catalog.json"), "utf8"));
   assert.equal(catalog.version, CONTENT_VERSION);
