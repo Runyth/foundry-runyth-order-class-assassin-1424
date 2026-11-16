@@ -1,20 +1,31 @@
 {
-  "_key": "!items!a555000000000017",
   "_id": "a555000000000017",
-  "name": "Seize the Moment",
-  "type": "feat",
-  "img": "icons/skills/movement/arrow-upward-yellow.webp",
-  "folder": null,
-  "sort": 0,
-  "ownership": {
-    "default": 0
+  "_key": "!items!a555000000000017",
+  "_stats": {
+    "coreVersion": "13.351",
+    "createdTime": 0,
+    "duplicateSource": null,
+    "exportSource": null,
+    "lastModifiedBy": "runythbuilder0000",
+    "modifiedTime": 0,
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3"
   },
+  "effects": [],
   "flags": {
+    "runyth-order": {
+      "source": {
+        "checksum": "c1d645145026279a7cba649e1a4f7c7036f26f30162a643fad2fce13bf7e58b9",
+        "contentVersion": "1.0.5",
+        "entryId": "seize-the-moment",
+        "importedAt": "2026-07-27T00:00:00.000Z",
+        "packId": "runyth-order-class-assassin-1424.features",
+        "providerId": "runyth-order-class-assassin-1424",
+        "schemaVersion": 1,
+        "sourceUuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a555000000000017"
+      }
+    },
     "runyth-order-class-assassin-1424": {
-      "schemaVersion": 2,
-      "managed": true,
-      "entryId": "seize-the-moment",
-      "contentVersion": "1.0.5",
       "automation": {
         "manualAction": "seize-the-moment",
         "restRecovery": [
@@ -22,44 +33,44 @@
           "long"
         ]
       },
+      "contentHash": "c1d645145026279a7cba649e1a4f7c7036f26f30162a643fad2fce13bf7e58b9",
+      "contentVersion": "1.0.5",
+      "entryId": "seize-the-moment",
+      "managed": true,
       "provenance": "Runyth",
-      "contentHash": "c1d645145026279a7cba649e1a4f7c7036f26f30162a643fad2fce13bf7e58b9"
-    },
-    "runyth-order": {
-      "source": {
-        "schemaVersion": 1,
-        "providerId": "runyth-order-class-assassin-1424",
-        "packId": "runyth-order-class-assassin-1424.features",
-        "entryId": "seize-the-moment",
-        "sourceUuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a555000000000017",
-        "contentVersion": "1.0.5",
-        "checksum": "c1d645145026279a7cba649e1a4f7c7036f26f30162a643fad2fce13bf7e58b9",
-        "importedAt": "2026-07-27T00:00:00.000Z"
-      }
+      "schemaVersion": 2
     }
   },
-  "effects": [],
+  "folder": null,
+  "img": "icons/skills/movement/arrow-upward-yellow.webp",
+  "name": "Seize the Moment",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 0,
   "system": {
+    "activities": {},
+    "advancement": [],
     "description": {
-      "value": "<h2>Seize the Moment</h2><p>At the beginning of your turn, you can choose to take advantage of the current battle state and seize the moment. If you choose to seize the moment, you gain a second action that you can take this turn, which can only be used for the Attack action. In addition, you can use Sneak Attack twice, instead of once, on this turn. Once you use this feature, you can't use it again until you finish a short or long rest.</p><p class=\"runyth-boundary\"><strong>Foundry boundary:</strong> The module creates a turn-scoped entitlement, authorizes exactly one additional Sneak Attack, rejects a third, and posts clear guidance. Foundry core does not expose a universal action-economy enforcement API, so the extra Attack-only action is represented rather than silently enforced.</p>",
-      "chat": ""
-    },
-    "source": {
-      "custom": "Runyth",
-      "book": "Runyth Order",
-      "page": "",
-      "license": "CC BY-SA 4.0",
-      "rules": "2024"
+      "chat": "",
+      "value": "<h2>Seize the Moment</h2><p>At the beginning of your turn, you can choose to take advantage of the current battle state and seize the moment. If you choose to seize the moment, you gain a second action that you can take this turn, which can only be used for the Attack action. In addition, you can use Sneak Attack twice, instead of once, on this turn. Once you use this feature, you can't use it again until you finish a short or long rest.</p><p class=\"runyth-boundary\"><strong>Foundry boundary:</strong> The module creates a turn-scoped entitlement, authorizes exactly one additional Sneak Attack, rejects a third, and posts clear guidance. Foundry core does not expose a universal action-economy enforcement API, so the extra Attack-only action is represented rather than silently enforced.</p>"
     },
     "identifier": "seize-the-moment",
-    "type": {
-      "value": "class",
-      "subtype": "rogue"
-    },
     "prerequisites": {
       "level": 17
     },
     "properties": [],
+    "source": {
+      "book": "Runyth Order",
+      "custom": "Runyth",
+      "license": "CC BY-SA 4.0",
+      "page": "",
+      "rules": "2024"
+    },
+    "type": {
+      "subtype": "rogue",
+      "value": "class"
+    },
     "uses": {
       "max": "1",
       "recovery": [
@@ -73,18 +84,7 @@
         }
       ],
       "spent": 0
-    },
-    "activities": {},
-    "advancement": []
+    }
   },
-  "_stats": {
-    "duplicateSource": null,
-    "coreVersion": "13.351",
-    "systemId": "dnd5e",
-    "systemVersion": "5.3.3",
-    "createdTime": 0,
-    "modifiedTime": 0,
-    "lastModifiedBy": "runythbuilder0000",
-    "exportSource": null
-  }
+  "type": "feat"
 }

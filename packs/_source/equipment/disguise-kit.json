@@ -1,77 +1,77 @@
 {
-  "_key": "!items!a557000000000003",
   "_id": "a557000000000003",
-  "name": "Disguise Kit",
-  "type": "tool",
-  "img": "icons/commodities/cloth/cloth-bolt-grey.webp",
-  "folder": null,
-  "sort": 0,
-  "ownership": {
-    "default": 0
+  "_key": "!items!a557000000000003",
+  "_stats": {
+    "coreVersion": "13.351",
+    "createdTime": 0,
+    "duplicateSource": null,
+    "exportSource": null,
+    "lastModifiedBy": "runythbuilder0000",
+    "modifiedTime": 0,
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3"
   },
   "effects": [],
   "flags": {
+    "runyth-order": {
+      "source": {
+        "checksum": "bfecbd8a3acd4070d5941dbee45b31f9dd4f1d9c640846179df9c3fe056c0c07",
+        "contentVersion": "1.0.5",
+        "entryId": "disguise-kit",
+        "importedAt": "2026-07-27T00:00:00.000Z",
+        "packId": "runyth-order-class-assassin-1424.equipment",
+        "providerId": "runyth-order-class-assassin-1424",
+        "schemaVersion": 1,
+        "sourceUuid": "Compendium.runyth-order-class-assassin-1424.equipment.Item.a557000000000003"
+      }
+    },
     "runyth-order-class-assassin-1424": {
-      "schemaVersion": 2,
-      "managed": true,
-      "entryId": "disguise-kit",
-      "contentVersion": "1.0.5",
       "automation": {
         "toolProficiencyKey": "disg"
       },
+      "contentHash": "bfecbd8a3acd4070d5941dbee45b31f9dd4f1d9c640846179df9c3fe056c0c07",
+      "contentVersion": "1.0.5",
+      "entryId": "disguise-kit",
+      "managed": true,
       "provenance": "Runyth",
-      "contentHash": "bfecbd8a3acd4070d5941dbee45b31f9dd4f1d9c640846179df9c3fe056c0c07"
-    },
-    "runyth-order": {
-      "source": {
-        "schemaVersion": 1,
-        "providerId": "runyth-order-class-assassin-1424",
-        "packId": "runyth-order-class-assassin-1424.equipment",
-        "entryId": "disguise-kit",
-        "sourceUuid": "Compendium.runyth-order-class-assassin-1424.equipment.Item.a557000000000003",
-        "contentVersion": "1.0.5",
-        "checksum": "bfecbd8a3acd4070d5941dbee45b31f9dd4f1d9c640846179df9c3fe056c0c07",
-        "importedAt": "2026-07-27T00:00:00.000Z"
-      }
+      "schemaVersion": 2
     }
   },
+  "folder": null,
+  "img": "icons/commodities/cloth/cloth-bolt-grey.webp",
+  "name": "Disguise Kit",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 0,
   "system": {
-    "description": {
-      "value": "<p>A provider-owned Disguise Kit granted by Assassin’s Tools. A player-owned equivalent is preserved and satisfies synchronization.</p>",
-      "chat": ""
-    },
-    "source": {
-      "custom": "Runyth",
-      "book": "Runyth Order",
-      "page": "",
-      "license": "CC BY-SA 4.0",
-      "rules": "2024"
-    },
-    "identifier": "disguise-kit",
-    "quantity": 1,
-    "weight": 0,
-    "price": {
-      "value": 0,
-      "denomination": "gp"
-    },
-    "type": {
-      "value": "art",
-      "baseItem": "disg"
-    },
     "ability": "cha",
-    "proficient": null,
     "bonus": "",
     "chatFlavor": "",
-    "properties": []
+    "description": {
+      "chat": "",
+      "value": "<p>A provider-owned Disguise Kit granted by Assassin’s Tools. A player-owned equivalent is preserved and satisfies synchronization.</p>"
+    },
+    "identifier": "disguise-kit",
+    "price": {
+      "denomination": "gp",
+      "value": 0
+    },
+    "proficient": null,
+    "properties": [],
+    "quantity": 1,
+    "source": {
+      "book": "Runyth Order",
+      "custom": "Runyth",
+      "license": "CC BY-SA 4.0",
+      "page": "",
+      "rules": "2024"
+    },
+    "type": {
+      "baseItem": "disg",
+      "value": "art"
+    },
+    "weight": 0
   },
-  "_stats": {
-    "duplicateSource": null,
-    "coreVersion": "13.351",
-    "systemId": "dnd5e",
-    "systemVersion": "5.3.3",
-    "createdTime": 0,
-    "modifiedTime": 0,
-    "lastModifiedBy": "runythbuilder0000",
-    "exportSource": null
-  }
+  "type": "tool"
 }

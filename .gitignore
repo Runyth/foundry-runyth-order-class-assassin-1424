@@ -4,3 +4,13 @@ dist/
 .staging/
 *.log
 .DS_Store
+# --- Runyth template managed (begin) ---
+coverage/
+.nyc_output/
+.cache/
+.runyth-template-source/
+.env
+.env.*
+!.env.example
+Thumbs.db
+# --- Runyth template managed (end) ---

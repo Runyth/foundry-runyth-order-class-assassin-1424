@@ -1,181 +1,181 @@
 {
-  "schemaVersion": 1,
-  "providerId": "runyth-order-class-assassin-1424",
-  "version": "1.0.5",
   "packs": [
     {
-      "id": "character-options",
-      "title": "Assassin 1424 Character Options",
-      "description": "Canonical character-options content for Assassin 1424.",
-      "contentKinds": [
-        "subclass"
-      ],
       "compendia": [
         "runyth-order-class-assassin-1424.character-options"
       ],
+      "contentKinds": [
+        "subclass"
+      ],
+      "description": "Canonical character-options content for Assassin 1424.",
       "entries": [
         {
           "id": "assassin-1424",
-          "title": "Assassin 1424",
-          "kind": "subclass",
-          "uuid": "Compendium.runyth-order-class-assassin-1424.character-options.Item.a551a551a551a551",
           "identifier": "runyth-order-class-assassin-1424",
-          "version": "1.0.5",
+          "kind": "subclass",
+          "metadata": {
+            "documentId": "a551a551a551a551"
+          },
           "tags": [
             "rogue",
             "assassin"
           ],
-          "metadata": {
-            "documentId": "a551a551a551a551"
-          }
+          "title": "Assassin 1424",
+          "uuid": "Compendium.runyth-order-class-assassin-1424.character-options.Item.a551a551a551a551",
+          "version": "1.0.5"
         }
-      ]
+      ],
+      "id": "character-options",
+      "title": "Assassin 1424 Character Options"
     },
     {
-      "id": "features",
-      "title": "Assassin 1424 Features",
-      "description": "Canonical feature content for Assassin 1424.",
-      "contentKinds": [
-        "feature"
-      ],
       "compendia": [
         "runyth-order-class-assassin-1424.features"
       ],
+      "contentKinds": [
+        "feature"
+      ],
+      "description": "Canonical feature content for Assassin 1424.",
       "entries": [
         {
           "id": "assassinate",
-          "title": "Assassinate",
-          "kind": "feature",
-          "uuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a551000000000003",
           "identifier": "assassinate",
-          "version": "1.0.5",
+          "kind": "feature",
+          "metadata": {
+            "documentId": "a551000000000003"
+          },
           "tags": [
             "rogue",
             "assassin"
           ],
-          "metadata": {
-            "documentId": "a551000000000003"
-          }
+          "title": "Assassinate",
+          "uuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a551000000000003",
+          "version": "1.0.5"
         },
         {
           "id": "assassins-tools",
-          "title": "Assassin’s Tools",
-          "kind": "feature",
-          "uuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a552000000000003",
           "identifier": "assassins-tools",
-          "version": "1.0.5",
+          "kind": "feature",
+          "metadata": {
+            "documentId": "a552000000000003"
+          },
           "tags": [
             "rogue",
             "assassin"
           ],
-          "metadata": {
-            "documentId": "a552000000000003"
-          }
+          "title": "Assassin’s Tools",
+          "uuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a552000000000003",
+          "version": "1.0.5"
         },
         {
           "id": "infiltration-expertise",
-          "title": "Infiltration Expertise",
-          "kind": "feature",
-          "uuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a553000000000009",
           "identifier": "infiltration-expertise",
-          "version": "1.0.5",
+          "kind": "feature",
+          "metadata": {
+            "documentId": "a553000000000009"
+          },
           "tags": [
             "rogue",
             "assassin"
           ],
-          "metadata": {
-            "documentId": "a553000000000009"
-          }
+          "title": "Infiltration Expertise",
+          "uuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a553000000000009",
+          "version": "1.0.5"
         },
         {
           "id": "shadow-in-the-night",
-          "title": "Shadow in the Night",
-          "kind": "feature",
-          "uuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a554000000000013",
           "identifier": "shadow-in-the-night",
-          "version": "1.0.5",
+          "kind": "feature",
+          "metadata": {
+            "documentId": "a554000000000013"
+          },
           "tags": [
             "rogue",
             "assassin"
           ],
-          "metadata": {
-            "documentId": "a554000000000013"
-          }
+          "title": "Shadow in the Night",
+          "uuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a554000000000013",
+          "version": "1.0.5"
         },
         {
           "id": "disappearing-act",
-          "title": "Disappearing Act",
-          "kind": "feature",
-          "uuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a556000000000013",
           "identifier": "disappearing-act",
-          "version": "1.0.5",
+          "kind": "feature",
+          "metadata": {
+            "documentId": "a556000000000013"
+          },
           "tags": [
             "rogue",
             "assassin"
           ],
-          "metadata": {
-            "documentId": "a556000000000013"
-          }
+          "title": "Disappearing Act",
+          "uuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a556000000000013",
+          "version": "1.0.5"
         },
         {
           "id": "seize-the-moment",
-          "title": "Seize the Moment",
-          "kind": "feature",
-          "uuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a555000000000017",
           "identifier": "seize-the-moment",
-          "version": "1.0.5",
+          "kind": "feature",
+          "metadata": {
+            "documentId": "a555000000000017"
+          },
           "tags": [
             "rogue",
             "assassin"
           ],
-          "metadata": {
-            "documentId": "a555000000000017"
-          }
+          "title": "Seize the Moment",
+          "uuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a555000000000017",
+          "version": "1.0.5"
         }
-      ]
+      ],
+      "id": "features",
+      "title": "Assassin 1424 Features"
     },
     {
-      "id": "equipment",
-      "title": "Assassin 1424 Equipment",
-      "description": "Canonical equipment content for Assassin 1424.",
-      "contentKinds": [
-        "equipment"
-      ],
       "compendia": [
         "runyth-order-class-assassin-1424.equipment"
       ],
+      "contentKinds": [
+        "equipment"
+      ],
+      "description": "Canonical equipment content for Assassin 1424.",
       "entries": [
         {
           "id": "disguise-kit",
-          "title": "Disguise Kit",
-          "kind": "equipment",
-          "uuid": "Compendium.runyth-order-class-assassin-1424.equipment.Item.a557000000000003",
           "identifier": "disguise-kit",
-          "version": "1.0.5",
+          "kind": "equipment",
+          "metadata": {
+            "documentId": "a557000000000003"
+          },
           "tags": [
             "rogue",
             "assassin"
           ],
-          "metadata": {
-            "documentId": "a557000000000003"
-          }
+          "title": "Disguise Kit",
+          "uuid": "Compendium.runyth-order-class-assassin-1424.equipment.Item.a557000000000003",
+          "version": "1.0.5"
         },
         {
           "id": "poisoners-kit",
-          "title": "Poisoner’s Kit",
-          "kind": "equipment",
-          "uuid": "Compendium.runyth-order-class-assassin-1424.equipment.Item.a558000000000003",
           "identifier": "poisoners-kit",
-          "version": "1.0.5",
+          "kind": "equipment",
+          "metadata": {
+            "documentId": "a558000000000003"
+          },
           "tags": [
             "rogue",
             "assassin"
           ],
-          "metadata": {
-            "documentId": "a558000000000003"
-          }
+          "title": "Poisoner’s Kit",
+          "uuid": "Compendium.runyth-order-class-assassin-1424.equipment.Item.a558000000000003",
+          "version": "1.0.5"
         }
-      ]
+      ],
+      "id": "equipment",
+      "title": "Assassin 1424 Equipment"
     }
-  ]
+  ],
+  "providerId": "runyth-order-class-assassin-1424",
+  "schemaVersion": 1,
+  "version": "1.0.5"
 }

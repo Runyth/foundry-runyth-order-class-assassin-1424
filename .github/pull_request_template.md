@@ -1,23 +1,13 @@
 ## Summary
 
-Describe the behavior and why it belongs in this complementary provider.
+## Compatibility and stored-data impact
 
-## Validation
+- [ ] Module ID, flags, settings, pack IDs, UUIDs, and public APIs remain compatible.
+- [ ] Any stored-data change has an idempotent migration and regression tests.
+- [ ] Optional integrations use documented public APIs.
 
-- [ ] `npm ci --ignore-scripts`
-- [ ] `npm run format:check`
-- [ ] `npm run lint`
-- [ ] `npm test`
-- [ ] `npm run validate`
-- [ ] `npm run build`
-- [ ] `npm run package`
-- [ ] `npm run release:verify`
-- [ ] Relevant live Foundry checks from `docs/MANUAL_LIVE_TESTS.md`
+## Verification
 
-## Compatibility and data safety
-
-- [ ] Uses only public Foundry V13 and D&D 5e 5.3.3 APIs.
-- [ ] Does not overwrite official Rogue or Sneak Attack content.
-- [ ] Preserves player-owned documents and user modifications.
-- [ ] Keeps English/German localization key parity.
-- [ ] Documents any automation limitation or flag-schema change.
+- [ ] `npm run check`
+- [ ] Live Foundry acceptance performed, or pending checks are explicitly documented.
+- [ ] User-facing changes are documented and localized in English and German.

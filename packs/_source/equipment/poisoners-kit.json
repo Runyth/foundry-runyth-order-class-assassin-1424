@@ -1,77 +1,77 @@
 {
-  "_key": "!items!a558000000000003",
   "_id": "a558000000000003",
-  "name": "Poisoner’s Kit",
-  "type": "tool",
-  "img": "icons/consumables/potions/bottle-bulb-corked-green.webp",
-  "folder": null,
-  "sort": 0,
-  "ownership": {
-    "default": 0
+  "_key": "!items!a558000000000003",
+  "_stats": {
+    "coreVersion": "13.351",
+    "createdTime": 0,
+    "duplicateSource": null,
+    "exportSource": null,
+    "lastModifiedBy": "runythbuilder0000",
+    "modifiedTime": 0,
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3"
   },
   "effects": [],
   "flags": {
+    "runyth-order": {
+      "source": {
+        "checksum": "c613233f136f9c32c310b0e0e1d5fd05faee071a842a330fbf11eddae9f81c7c",
+        "contentVersion": "1.0.5",
+        "entryId": "poisoners-kit",
+        "importedAt": "2026-07-27T00:00:00.000Z",
+        "packId": "runyth-order-class-assassin-1424.equipment",
+        "providerId": "runyth-order-class-assassin-1424",
+        "schemaVersion": 1,
+        "sourceUuid": "Compendium.runyth-order-class-assassin-1424.equipment.Item.a558000000000003"
+      }
+    },
     "runyth-order-class-assassin-1424": {
-      "schemaVersion": 2,
-      "managed": true,
-      "entryId": "poisoners-kit",
-      "contentVersion": "1.0.5",
       "automation": {
         "toolProficiencyKey": "pois"
       },
+      "contentHash": "c613233f136f9c32c310b0e0e1d5fd05faee071a842a330fbf11eddae9f81c7c",
+      "contentVersion": "1.0.5",
+      "entryId": "poisoners-kit",
+      "managed": true,
       "provenance": "Runyth",
-      "contentHash": "c613233f136f9c32c310b0e0e1d5fd05faee071a842a330fbf11eddae9f81c7c"
-    },
-    "runyth-order": {
-      "source": {
-        "schemaVersion": 1,
-        "providerId": "runyth-order-class-assassin-1424",
-        "packId": "runyth-order-class-assassin-1424.equipment",
-        "entryId": "poisoners-kit",
-        "sourceUuid": "Compendium.runyth-order-class-assassin-1424.equipment.Item.a558000000000003",
-        "contentVersion": "1.0.5",
-        "checksum": "c613233f136f9c32c310b0e0e1d5fd05faee071a842a330fbf11eddae9f81c7c",
-        "importedAt": "2026-07-27T00:00:00.000Z"
-      }
+      "schemaVersion": 2
     }
   },
+  "folder": null,
+  "img": "icons/consumables/potions/bottle-bulb-corked-green.webp",
+  "name": "Poisoner’s Kit",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 0,
   "system": {
-    "description": {
-      "value": "<p>A provider-owned Poisoner’s Kit granted by Assassin’s Tools. A player-owned equivalent is preserved and satisfies synchronization.</p>",
-      "chat": ""
-    },
-    "source": {
-      "custom": "Runyth",
-      "book": "Runyth Order",
-      "page": "",
-      "license": "CC BY-SA 4.0",
-      "rules": "2024"
-    },
-    "identifier": "poisoners-kit",
-    "quantity": 1,
-    "weight": 0,
-    "price": {
-      "value": 0,
-      "denomination": "gp"
-    },
-    "type": {
-      "value": "art",
-      "baseItem": "pois"
-    },
     "ability": "int",
-    "proficient": null,
     "bonus": "",
     "chatFlavor": "",
-    "properties": []
+    "description": {
+      "chat": "",
+      "value": "<p>A provider-owned Poisoner’s Kit granted by Assassin’s Tools. A player-owned equivalent is preserved and satisfies synchronization.</p>"
+    },
+    "identifier": "poisoners-kit",
+    "price": {
+      "denomination": "gp",
+      "value": 0
+    },
+    "proficient": null,
+    "properties": [],
+    "quantity": 1,
+    "source": {
+      "book": "Runyth Order",
+      "custom": "Runyth",
+      "license": "CC BY-SA 4.0",
+      "page": "",
+      "rules": "2024"
+    },
+    "type": {
+      "baseItem": "pois",
+      "value": "art"
+    },
+    "weight": 0
   },
-  "_stats": {
-    "duplicateSource": null,
-    "coreVersion": "13.351",
-    "systemId": "dnd5e",
-    "systemVersion": "5.3.3",
-    "createdTime": 0,
-    "modifiedTime": 0,
-    "lastModifiedBy": "runythbuilder0000",
-    "exportSource": null
-  }
+  "type": "tool"
 }

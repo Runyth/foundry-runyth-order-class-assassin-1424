@@ -1,63 +1,58 @@
 {
-  "_key": "!items!a551a551a551a551",
   "_id": "a551a551a551a551",
-  "name": "Assassin 1424",
-  "type": "subclass",
-  "img": "icons/skills/melee/strike-dagger-blood-red.webp",
-  "folder": null,
-  "sort": 0,
-  "ownership": {
-    "default": 0
+  "_key": "!items!a551a551a551a551",
+  "_stats": {
+    "coreVersion": "13.351",
+    "createdTime": 0,
+    "duplicateSource": null,
+    "exportSource": null,
+    "lastModifiedBy": "runythbuilder0000",
+    "modifiedTime": 0,
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3"
   },
   "effects": [],
   "flags": {
+    "runyth-order": {
+      "source": {
+        "checksum": "13d49c5de911d2b7428b3f1d1950254b91d5c743a0cee9548889b25cde51a01f",
+        "contentVersion": "1.0.5",
+        "entryId": "assassin-1424",
+        "importedAt": "2026-07-27T00:00:00.000Z",
+        "packId": "runyth-order-class-assassin-1424.character-options",
+        "providerId": "runyth-order-class-assassin-1424",
+        "schemaVersion": 1,
+        "sourceUuid": "Compendium.runyth-order-class-assassin-1424.character-options.Item.a551a551a551a551"
+      }
+    },
     "runyth-order-class-assassin-1424": {
-      "schemaVersion": 2,
-      "managed": true,
-      "entryId": "assassin-1424",
-      "contentVersion": "1.0.5",
       "automation": {
         "advancement": true
       },
+      "contentHash": "13d49c5de911d2b7428b3f1d1950254b91d5c743a0cee9548889b25cde51a01f",
+      "contentVersion": "1.0.5",
+      "entryId": "assassin-1424",
+      "managed": true,
       "provenance": "Runyth",
-      "contentHash": "13d49c5de911d2b7428b3f1d1950254b91d5c743a0cee9548889b25cde51a01f"
-    },
-    "runyth-order": {
-      "source": {
-        "schemaVersion": 1,
-        "providerId": "runyth-order-class-assassin-1424",
-        "packId": "runyth-order-class-assassin-1424.character-options",
-        "entryId": "assassin-1424",
-        "sourceUuid": "Compendium.runyth-order-class-assassin-1424.character-options.Item.a551a551a551a551",
-        "contentVersion": "1.0.5",
-        "checksum": "13d49c5de911d2b7428b3f1d1950254b91d5c743a0cee9548889b25cde51a01f",
-        "importedAt": "2026-07-27T00:00:00.000Z"
-      }
+      "schemaVersion": 2
     }
   },
+  "folder": null,
+  "img": "icons/skills/melee/strike-dagger-blood-red.webp",
+  "name": "Assassin 1424",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 0,
   "system": {
-    "description": {
-      "value": "<h1>Assassin 1424</h1><p>A Rogue subclass for ambushes, infiltration, theatrical escape, urban pursuit, and decisive turn control.</p>",
-      "chat": ""
-    },
-    "source": {
-      "custom": "Runyth",
-      "book": "Runyth Order",
-      "page": "",
-      "license": "CC BY-SA 4.0",
-      "rules": "2024"
-    },
-    "identifier": "runyth-order-class-assassin-1424",
-    "classIdentifier": "rogue",
     "advancement": [
       {
         "_id": "ad03000000000001",
-        "type": "ItemGrant",
         "configuration": {
           "items": [
             {
-              "uuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a551000000000003",
-              "optional": false
+              "optional": false,
+              "uuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a551000000000003"
             }
           ],
           "optional": false,
@@ -70,19 +65,19 @@
             }
           }
         },
-        "value": {},
+        "icon": "icons/skills/melee/strike-dagger-blood-red.webp",
         "level": 3,
         "title": "Assassinate",
-        "icon": "icons/skills/melee/strike-dagger-blood-red.webp"
+        "type": "ItemGrant",
+        "value": {}
       },
       {
         "_id": "ad03000000000002",
-        "type": "ItemGrant",
         "configuration": {
           "items": [
             {
-              "uuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a552000000000003",
-              "optional": false
+              "optional": false,
+              "uuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a552000000000003"
             }
           ],
           "optional": false,
@@ -95,19 +90,19 @@
             }
           }
         },
-        "value": {},
+        "icon": "icons/skills/melee/strike-dagger-blood-red.webp",
         "level": 3,
         "title": "Assassin’s Tools",
-        "icon": "icons/skills/melee/strike-dagger-blood-red.webp"
+        "type": "ItemGrant",
+        "value": {}
       },
       {
         "_id": "ad09000000000001",
-        "type": "ItemGrant",
         "configuration": {
           "items": [
             {
-              "uuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a553000000000009",
-              "optional": false
+              "optional": false,
+              "uuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a553000000000009"
             }
           ],
           "optional": false,
@@ -120,23 +115,23 @@
             }
           }
         },
-        "value": {},
+        "icon": "icons/skills/melee/strike-dagger-blood-red.webp",
         "level": 9,
         "title": "Infiltration Expertise",
-        "icon": "icons/skills/melee/strike-dagger-blood-red.webp"
+        "type": "ItemGrant",
+        "value": {}
       },
       {
         "_id": "ad13000000000001",
-        "type": "ItemGrant",
         "configuration": {
           "items": [
             {
-              "uuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a554000000000013",
-              "optional": false
+              "optional": false,
+              "uuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a554000000000013"
             },
             {
-              "uuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a556000000000013",
-              "optional": false
+              "optional": false,
+              "uuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a556000000000013"
             }
           ],
           "optional": false,
@@ -149,19 +144,19 @@
             }
           }
         },
-        "value": {},
+        "icon": "icons/skills/melee/strike-dagger-blood-red.webp",
         "level": 13,
         "title": "Shadow in the Night",
-        "icon": "icons/skills/melee/strike-dagger-blood-red.webp"
+        "type": "ItemGrant",
+        "value": {}
       },
       {
         "_id": "ad17000000000001",
-        "type": "ItemGrant",
         "configuration": {
           "items": [
             {
-              "uuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a555000000000017",
-              "optional": false
+              "optional": false,
+              "uuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a555000000000017"
             }
           ],
           "optional": false,
@@ -174,26 +169,31 @@
             }
           }
         },
-        "value": {},
+        "icon": "icons/skills/melee/strike-dagger-blood-red.webp",
         "level": 17,
         "title": "Seize the Moment",
-        "icon": "icons/skills/melee/strike-dagger-blood-red.webp"
+        "type": "ItemGrant",
+        "value": {}
       }
     ],
+    "classIdentifier": "rogue",
+    "description": {
+      "chat": "",
+      "value": "<h1>Assassin 1424</h1><p>A Rogue subclass for ambushes, infiltration, theatrical escape, urban pursuit, and decisive turn control.</p>"
+    },
+    "identifier": "runyth-order-class-assassin-1424",
+    "source": {
+      "book": "Runyth Order",
+      "custom": "Runyth",
+      "license": "CC BY-SA 4.0",
+      "page": "",
+      "rules": "2024"
+    },
     "spellcasting": {
-      "progression": "none",
       "ability": "",
-      "preparation": {}
+      "preparation": {},
+      "progression": "none"
     }
   },
-  "_stats": {
-    "duplicateSource": null,
-    "coreVersion": "13.351",
-    "systemId": "dnd5e",
-    "systemVersion": "5.3.3",
-    "createdTime": 0,
-    "modifiedTime": 0,
-    "lastModifiedBy": "runythbuilder0000",
-    "exportSource": null
-  }
+  "type": "subclass"
 }

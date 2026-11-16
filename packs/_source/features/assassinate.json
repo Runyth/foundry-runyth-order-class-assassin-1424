@@ -1,124 +1,124 @@
 {
-  "_key": "!items!a551000000000003",
   "_id": "a551000000000003",
-  "name": "Assassinate",
-  "type": "feat",
-  "img": "icons/skills/melee/strike-dagger-skull-white.webp",
-  "folder": null,
-  "sort": 0,
-  "ownership": {
-    "default": 0
-  },
-  "flags": {
-    "runyth-order-class-assassin-1424": {
-      "schemaVersion": 2,
-      "managed": true,
-      "entryId": "assassinate",
-      "contentVersion": "1.0.5",
-      "automation": {
-        "initiativeAdvantage": true,
-        "assassinStrike": "native-critical-damage-dialog"
-      },
-      "provenance": "Runyth",
-      "contentHash": "9cda79b782c0e147894d68542818ce4af1217310c673ee89835bc56233dadec6"
-    },
-    "runyth-order": {
-      "source": {
-        "schemaVersion": 1,
-        "providerId": "runyth-order-class-assassin-1424",
-        "packId": "runyth-order-class-assassin-1424.features",
-        "entryId": "assassinate",
-        "sourceUuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a551000000000003",
-        "contentVersion": "1.0.5",
-        "checksum": "9cda79b782c0e147894d68542818ce4af1217310c673ee89835bc56233dadec6",
-        "importedAt": "2026-07-27T00:00:00.000Z"
-      }
-    }
+  "_key": "!items!a551000000000003",
+  "_stats": {
+    "coreVersion": "13.351",
+    "createdTime": 0,
+    "duplicateSource": null,
+    "exportSource": null,
+    "lastModifiedBy": "runythbuilder0000",
+    "modifiedTime": 0,
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3"
   },
   "effects": [
     {
-      "_key": "!items.effects!a551000000000003.e551000000000003",
       "_id": "e551000000000003",
-      "name": "Assassinate — Initiative Advantage",
-      "img": "icons/skills/melee/strike-dagger-skull-white.webp",
-      "origin": "Compendium.runyth-order-class-assassin-1424.features.Item.a551000000000003",
-      "disabled": false,
-      "transfer": true,
-      "statuses": [],
+      "_key": "!items.effects!a551000000000003.e551000000000003",
       "changes": [
         {
           "key": "system.attributes.init.roll.mode",
           "mode": 2,
-          "value": "1",
-          "priority": 20
+          "priority": 20,
+          "value": "1"
         }
       ],
+      "disabled": false,
       "duration": {
-        "startTime": null,
-        "seconds": null,
         "rounds": null,
-        "turns": null,
+        "seconds": null,
         "startRound": null,
-        "startTurn": null
+        "startTime": null,
+        "startTurn": null,
+        "turns": null
       },
       "flags": {
-        "runyth-order-class-assassin-1424": {
-          "schemaVersion": 2,
-          "managed": true,
-          "role": "initiative-advantage"
-        },
         "runyth-order": {
           "source": {
-            "schemaVersion": 1,
-            "providerId": "runyth-order-class-assassin-1424",
-            "packId": "runyth-order-class-assassin-1424.features",
-            "entryId": "assassinate.initiative-advantage",
-            "sourceUuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a551000000000003.ActiveEffect.e551000000000003",
-            "contentVersion": "1.0.5",
             "checksum": "da21750ffb44791c88424920afe219957f0583b801a97d0688b3d9064ceab294",
-            "importedAt": "2026-07-27T00:00:00.000Z"
+            "contentVersion": "1.0.5",
+            "entryId": "assassinate.initiative-advantage",
+            "importedAt": "2026-07-27T00:00:00.000Z",
+            "packId": "runyth-order-class-assassin-1424.features",
+            "providerId": "runyth-order-class-assassin-1424",
+            "schemaVersion": 1,
+            "sourceUuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a551000000000003.ActiveEffect.e551000000000003"
           }
+        },
+        "runyth-order-class-assassin-1424": {
+          "managed": true,
+          "role": "initiative-advantage",
+          "schemaVersion": 2
         }
-      }
+      },
+      "img": "icons/skills/melee/strike-dagger-skull-white.webp",
+      "name": "Assassinate — Initiative Advantage",
+      "origin": "Compendium.runyth-order-class-assassin-1424.features.Item.a551000000000003",
+      "statuses": [],
+      "transfer": true
     }
   ],
-  "system": {
-    "description": {
-      "value": "<h2>Assassinate</h2><p>You’re adept at ambushing a target, granting you the following benefits:</p><h3>Initiative</h3><p>You have permanent advantage on Initiative rolls.</p><h3>Assassin Strike</h3><p>You are at your deadliest when you attack a surprised enemy. Any weapon attack you score against a surprised creature is a critical hit.</p><p class=\"runyth-boundary\"><strong>Foundry workflow:</strong> Roll the weapon attack normally. When the GM confirms that the target is explicitly Surprised and the attack hits, select the standard <em>Critical Hit</em> option in the D&amp;D 5e damage dialog. This module intentionally adds no separate Assassin Strike attack button.</p>",
-      "chat": ""
+  "flags": {
+    "runyth-order": {
+      "source": {
+        "checksum": "9cda79b782c0e147894d68542818ce4af1217310c673ee89835bc56233dadec6",
+        "contentVersion": "1.0.5",
+        "entryId": "assassinate",
+        "importedAt": "2026-07-27T00:00:00.000Z",
+        "packId": "runyth-order-class-assassin-1424.features",
+        "providerId": "runyth-order-class-assassin-1424",
+        "schemaVersion": 1,
+        "sourceUuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a551000000000003"
+      }
     },
-    "source": {
-      "custom": "Runyth",
-      "book": "Runyth Order",
-      "page": "",
-      "license": "CC BY-SA 4.0",
-      "rules": "2024"
+    "runyth-order-class-assassin-1424": {
+      "automation": {
+        "assassinStrike": "native-critical-damage-dialog",
+        "initiativeAdvantage": true
+      },
+      "contentHash": "9cda79b782c0e147894d68542818ce4af1217310c673ee89835bc56233dadec6",
+      "contentVersion": "1.0.5",
+      "entryId": "assassinate",
+      "managed": true,
+      "provenance": "Runyth",
+      "schemaVersion": 2
+    }
+  },
+  "folder": null,
+  "img": "icons/skills/melee/strike-dagger-skull-white.webp",
+  "name": "Assassinate",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 0,
+  "system": {
+    "activities": {},
+    "advancement": [],
+    "description": {
+      "chat": "",
+      "value": "<h2>Assassinate</h2><p>You’re adept at ambushing a target, granting you the following benefits:</p><h3>Initiative</h3><p>You have permanent advantage on Initiative rolls.</p><h3>Assassin Strike</h3><p>You are at your deadliest when you attack a surprised enemy. Any weapon attack you score against a surprised creature is a critical hit.</p><p class=\"runyth-boundary\"><strong>Foundry workflow:</strong> Roll the weapon attack normally. When the GM confirms that the target is explicitly Surprised and the attack hits, select the standard <em>Critical Hit</em> option in the D&amp;D 5e damage dialog. This module intentionally adds no separate Assassin Strike attack button.</p>"
     },
     "identifier": "assassinate",
-    "type": {
-      "value": "class",
-      "subtype": "rogue"
-    },
     "prerequisites": {
       "level": 3
     },
     "properties": [],
+    "source": {
+      "book": "Runyth Order",
+      "custom": "Runyth",
+      "license": "CC BY-SA 4.0",
+      "page": "",
+      "rules": "2024"
+    },
+    "type": {
+      "subtype": "rogue",
+      "value": "class"
+    },
     "uses": {
       "max": "",
       "recovery": [],
       "spent": 0
-    },
-    "activities": {},
-    "advancement": []
+    }
   },
-  "_stats": {
-    "duplicateSource": null,
-    "coreVersion": "13.351",
-    "systemId": "dnd5e",
-    "systemVersion": "5.3.3",
-    "createdTime": 0,
-    "modifiedTime": 0,
-    "lastModifiedBy": "runythbuilder0000",
-    "exportSource": null
-  }
+  "type": "feat"
 }

@@ -1,30 +1,38 @@
 {
-  "name": "runyth-order-class-assassin-1424",
-  "version": "1.0.10",
-  "private": true,
-  "type": "module",
   "description": "Runyth Order complementary provider for the Assassin 1424 Rogue subclass.",
   "engines": {
     "node": ">=22.13.0 <27"
   },
-  "scripts": {
-    "format": "node tools/format.mjs --write",
-    "format:check": "node tools/format.mjs --check",
-    "lint": "node tools/lint.mjs",
-    "test": "node --test test/*.test.mjs",
-    "validate": "node tools/validate.mjs",
-    "build": "node tools/build.mjs",
-    "package": "node tools/package.mjs",
-    "release:verify": "node tools/verify-release.mjs",
-    "check": "npm run format:check && npm run lint && npm run catalog:check && npm run content:hash:check && npm test && npm run validate && npm run build && npm run package && npm run release:verify",
-    "content:hash": "node tools/update-content-hashes.mjs --write",
-    "content:hash:check": "node tools/update-content-hashes.mjs",
-    "catalog:generate": "node tools/generate-runtime-catalog.mjs --write",
-    "catalog:check": "node tools/generate-runtime-catalog.mjs"
-  },
+  "license": "AGPL-3.0-or-later",
+  "name": "runyth-order-class-assassin-1424",
+  "packageManager": "npm@11.16.0",
+  "private": true,
   "repository": {
     "type": "git",
     "url": "https://github.com/Runyth/foundry-runyth-order-class-assassin-1424.git"
   },
-  "license": "AGPL-3.0-or-later"
+  "scripts": {
+    "adopt": "node tools/adopt-existing.mjs",
+    "audit": "node tools/audit-foundry.mjs",
+    "bootstrap": "node tools/bootstrap.mjs",
+    "build": "node tools/build.mjs",
+    "catalog:check": "node tools/generate-runtime-catalog.mjs",
+    "catalog:generate": "node tools/generate-runtime-catalog.mjs --write",
+    "check": "npm run format:check && npm run lint && npm run catalog:check && npm run content:hash:check && npm test && npm run validate && npm run build && npm run package && npm run release:verify",
+    "content:hash": "node tools/update-content-hashes.mjs --write",
+    "content:hash:check": "node tools/update-content-hashes.mjs",
+    "format": "node tools/format.mjs --write",
+    "format:check": "node tools/format.mjs --check",
+    "lint": "node tools/lint.mjs",
+    "package": "node tools/package.mjs",
+    "release:assert": "node tools/assert-release-tag.mjs",
+    "release:verify": "node tools/verify-release.mjs",
+    "template:sync": "node tools/template-sync.mjs",
+    "test": "node --test --test-reporter=spec",
+    "validate": "node tools/validate.mjs",
+    "verify:release": "node tools/verify-release.mjs",
+    "version:set": "node tools/set-version.mjs"
+  },
+  "type": "module",
+  "version": "1.0.10"
 }

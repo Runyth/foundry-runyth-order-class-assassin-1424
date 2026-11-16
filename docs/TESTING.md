@@ -1,17 +1,18 @@
-# Testing
+# Testing and validation
 
-Automated tests cover provider registration, the accepted `runyth-order` module identity, exact public API version compatibility, canonical source namespaces, both migrations, content progression, Actor synchronization, validation, automation state, subclass discovery, deterministic pack round trips, localization, deterministic single-file browser bundling, and archive quality gates.
+`npm run check` executes the complete deterministic gate:
 
-The pack gate rejects:
+1. formatting verification;
+2. manifest, package, path, import, and localization validation;
+3. deprecated/private/unsafe Foundry API audit;
+4. Node unit and regression tests;
+5. deterministic install and source builds;
+6. archive root, content, manifest, version, and checksum verification.
 
-- empty packs;
-- invalid Foundry document IDs;
-- duplicate document IDs;
-- malformed JSON lines;
-- mismatched round-trip content;
-- old provisional custom LevelDB tooling;
-- browser runtime bundles with unresolved secondary imports or missing formerly transitive modules.
+Shared tests live under `test/runyth/`. Module tests live elsewhere under
+`test/` and are never overwritten by template synchronization.
 
-Pre-release live testing of the pre-rename module supplied the console evidence that led to the 1.0.4 workflow changes. The 1.0.5 API and empty-pack defects are derived from the later supplied startup log. The 1.0.6 runtime-ESM packaging defect is derived from the supplied patch prompt reporting `net::ERR_FAILED` for secondary modules. The 1.0.7 manifest/archive integrity defect is derived from the supplied patch prompt reporting an HTTP 404 for the declared `src/main.mjs` entry. The build environment does not contain a Foundry browser, so no post-fix live result is claimed.
-
-Use `MANUAL_LIVE_TESTS.md` for final qualification.
+Static validation cannot prove browser rendering, permissions, socket behavior,
+Foundry document migrations, or independent GM/player state. Each interactive
+module must maintain a live Foundry acceptance checklist and record actual
+results without converting pending checks into passes.

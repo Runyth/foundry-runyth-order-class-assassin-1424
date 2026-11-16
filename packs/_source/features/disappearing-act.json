@@ -1,20 +1,31 @@
 {
-  "_key": "!items!a556000000000013",
   "_id": "a556000000000013",
-  "name": "Disappearing Act",
-  "type": "feat",
-  "img": "icons/magic/air/fog-gas-smoke-swirling-gray.webp",
-  "folder": null,
-  "sort": 0,
-  "ownership": {
-    "default": 0
+  "_key": "!items!a556000000000013",
+  "_stats": {
+    "coreVersion": "13.351",
+    "createdTime": 0,
+    "duplicateSource": null,
+    "exportSource": null,
+    "lastModifiedBy": "runythbuilder0000",
+    "modifiedTime": 0,
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3"
   },
+  "effects": [],
   "flags": {
+    "runyth-order": {
+      "source": {
+        "checksum": "01dbb2a840b4d7572df3d10228b822701c41c085f15ab9a6acf8e3164f1d73f9",
+        "contentVersion": "1.0.5",
+        "entryId": "disappearing-act",
+        "importedAt": "2026-07-27T00:00:00.000Z",
+        "packId": "runyth-order-class-assassin-1424.features",
+        "providerId": "runyth-order-class-assassin-1424",
+        "schemaVersion": 1,
+        "sourceUuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a556000000000013"
+      }
+    },
     "runyth-order-class-assassin-1424": {
-      "schemaVersion": 2,
-      "managed": true,
-      "entryId": "disappearing-act",
-      "contentVersion": "1.0.5",
       "automation": {
         "manualAction": "disappearing-act",
         "restRecovery": [
@@ -22,44 +33,44 @@
           "long"
         ]
       },
+      "contentHash": "01dbb2a840b4d7572df3d10228b822701c41c085f15ab9a6acf8e3164f1d73f9",
+      "contentVersion": "1.0.5",
+      "entryId": "disappearing-act",
+      "managed": true,
       "provenance": "Runyth",
-      "contentHash": "01dbb2a840b4d7572df3d10228b822701c41c085f15ab9a6acf8e3164f1d73f9"
-    },
-    "runyth-order": {
-      "source": {
-        "schemaVersion": 1,
-        "providerId": "runyth-order-class-assassin-1424",
-        "packId": "runyth-order-class-assassin-1424.features",
-        "entryId": "disappearing-act",
-        "sourceUuid": "Compendium.runyth-order-class-assassin-1424.features.Item.a556000000000013",
-        "contentVersion": "1.0.5",
-        "checksum": "01dbb2a840b4d7572df3d10228b822701c41c085f15ab9a6acf8e3164f1d73f9",
-        "importedAt": "2026-07-27T00:00:00.000Z"
-      }
+      "schemaVersion": 2
     }
   },
-  "effects": [],
+  "folder": null,
+  "img": "icons/magic/air/fog-gas-smoke-swirling-gray.webp",
+  "name": "Disappearing Act",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 0,
   "system": {
+    "activities": {},
+    "advancement": [],
     "description": {
-      "value": "<h2>Disappearing Act</h2><p>When you take damage, you can use your Reaction to create a distraction (smoke, flash, sudden leap). You immediately take the Hide Action and can move up to half your Speed without provoking Opportunity Attacks. Once you use this ability, you can't use it again until you finish a short or long rest.</p><p>Use the actor-sheet <strong>Disappearing Act</strong> control for manual activation. Damage-triggered activation prompts the selected controlling user.</p>",
-      "chat": ""
-    },
-    "source": {
-      "custom": "Runyth",
-      "book": "Runyth Order",
-      "page": "",
-      "license": "CC BY-SA 4.0",
-      "rules": "2024"
+      "chat": "",
+      "value": "<h2>Disappearing Act</h2><p>When you take damage, you can use your Reaction to create a distraction (smoke, flash, sudden leap). You immediately take the Hide Action and can move up to half your Speed without provoking Opportunity Attacks. Once you use this ability, you can't use it again until you finish a short or long rest.</p><p>Use the actor-sheet <strong>Disappearing Act</strong> control for manual activation. Damage-triggered activation prompts the selected controlling user.</p>"
     },
     "identifier": "disappearing-act",
-    "type": {
-      "value": "class",
-      "subtype": "rogue"
-    },
     "prerequisites": {
       "level": 13
     },
     "properties": [],
+    "source": {
+      "book": "Runyth Order",
+      "custom": "Runyth",
+      "license": "CC BY-SA 4.0",
+      "page": "",
+      "rules": "2024"
+    },
+    "type": {
+      "subtype": "rogue",
+      "value": "class"
+    },
     "uses": {
       "max": "1",
       "recovery": [
@@ -73,18 +84,7 @@
         }
       ],
       "spent": 0
-    },
-    "activities": {},
-    "advancement": []
+    }
   },
-  "_stats": {
-    "duplicateSource": null,
-    "coreVersion": "13.351",
-    "systemId": "dnd5e",
-    "systemVersion": "5.3.3",
-    "createdTime": 0,
-    "modifiedTime": 0,
-    "lastModifiedBy": "runythbuilder0000",
-    "exportSource": null
-  }
+  "type": "feat"
 }

@@ -1,18 +1,11 @@
 # Contributing
 
-This repository follows the Runyth provider contract. Changes must preserve stable provider entry IDs, source metadata, deterministic archives, English/German localization parity, and the exact compatibility matrix.
+1. Add or update tests with the change.
+2. Run `npm run check`.
+3. Document compatibility or migration impact.
+4. Commit directly to the default branch. Pull requests are disabled across the
+   Runyth organization; open an issue for bug reports and feature requests.
+5. Sign the commit with the Runyth maintainer key.
 
-The project licence is `AGPL-3.0-or-later`. Keep the `SPDX-License-Identifier` header at the top of source files.
-
-Use `master` as the default branch.
-
-Run before opening a pull request:
-
-```text
-npm ci --ignore-scripts
-npm run check
-```
-
-Use the repository’s capitalized Conventional Commit style, for example `Fix: Restore subclass picker discovery`.
-
-Do not include credentials, world exports, or player information in issues or pull requests.
+Do not commit generated `dist/` assets, local Foundry data, credentials, or
+copyrighted third-party material without a verified redistribution right.
