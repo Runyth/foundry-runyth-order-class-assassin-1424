@@ -21,8 +21,8 @@ test("publication scan accepts the project tree and rejects credential canaries"
   assert.ok(prohibitedMatches(["priv", "ate ", "camp", "aign"].join("")).includes("removed attribution rumour"));
 });
 
-test("published release key verifies the repository history", async () => {
-  assert.deepEqual(await verifyCommitSignatures(root, resolve(root, "keys/release-signing.asc")), []);
+test("trusted signing keys verify the repository history", async () => {
+  assert.deepEqual(await verifyCommitSignatures(root, resolve(root, "keys")), []);
 });
 
 test("source staging reconstructs a credential-free Git repository", async () => {

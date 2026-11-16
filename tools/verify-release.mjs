@@ -177,7 +177,7 @@ if (sourceEntries.includes(`${sourceRoot}/.git/config`)) {
   failures.push("Public source archive must contain reconstructed Git metadata.");
 }
 if (sourceEntries.includes(`${sourceRoot}/.git/config`)) {
-  failures.push(...await verifyCommitSignatures(resolve(scanRoot, "source", sourceRoot), resolve(root, "keys/release-signing.asc")));
+  failures.push(...await verifyCommitSignatures(resolve(scanRoot, "source", sourceRoot), resolve(root, "keys")));
 }
 
 const secondPackage = run("npm", ["run", "package"]);
